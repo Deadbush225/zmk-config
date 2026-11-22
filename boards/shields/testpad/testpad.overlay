@@ -7,6 +7,7 @@
 
     kscan0: kscan_0 {
         compatible = "zmk,kscan-gpio-matrix";
+        wakeup-source;
         diode-direction = "row2col"; 
 
         // 5 ROWS (Pushing power out)
